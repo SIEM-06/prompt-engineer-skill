@@ -26,7 +26,7 @@ The same prompt does not work equally well everywhere. Claude responds best to X
 **Claude Code**
 
 ```bash
-git clone https://github.com/SIEM-06/prompt-muhendisi-skill.git ~/.claude/skills/prompt-engineer
+git clone https://github.com/SIEM-06/prompt-engineer-skill.git ~/.claude/skills/prompt-engineer
 ```
 
 **Claude app (claude.ai / desktop)**
