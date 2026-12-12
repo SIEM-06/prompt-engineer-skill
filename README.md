@@ -23,7 +23,15 @@ The same prompt does not work equally well everywhere. Claude responds best to X
 
 ## Installation
 
-**Claude Code**
+**Claude Code plugin (one command)**
+
+```text
+/plugin install prompt-engineer --marketplace SIEM-06/prompt-engineer-skill
+```
+
+Or add the marketplace once and install from it: `/plugin marketplace add SIEM-06/prompt-engineer-skill`, then `/plugin install prompt-engineer@prompt-engineer-skill`. All of my skills are also listed in one marketplace: `/plugin marketplace add SIEM-06/claude-profession-skills`.
+
+**Claude Code (manual copy)**
 
 ```bash
 git clone https://github.com/SIEM-06/prompt-engineer-skill.git ~/.claude/skills/prompt-engineer

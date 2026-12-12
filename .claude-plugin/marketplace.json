@@ -1,0 +1,15 @@
+{
+  "name": "prompt-engineer-skill",
+  "description": "Prompt Engineer by Arda Furkan Deveci (SIEM-06)",
+  "owner": {
+    "name": "Arda Furkan Deveci",
+    "url": "https://github.com/SIEM-06"
+  },
+  "plugins": [
+    {
+      "name": "prompt-engineer",
+      "source": "./",
+      "description": "Turns rough ideas into Master Prompts tailored to the target AI tool: Claude, GPT, Gemini, Midjourney, Cursor and more."
+    }
+  ]
+}

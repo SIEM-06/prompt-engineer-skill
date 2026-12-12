@@ -1,0 +1,18 @@
+{
+  "name": "prompt-engineer",
+  "displayName": "Prompt Engineer",
+  "version": "0.1.0",
+  "description": "Turns rough ideas into Master Prompts tailored to the target AI tool: Claude, GPT, Gemini, Midjourney, Cursor and more.",
+  "author": {
+    "name": "Arda Furkan Deveci",
+    "url": "https://github.com/SIEM-06"
+  },
+  "homepage": "https://github.com/SIEM-06/prompt-engineer-skill",
+  "repository": "https://github.com/SIEM-06/prompt-engineer-skill",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "prompt-engineering",
+    "prompts"
+  ]
+}
